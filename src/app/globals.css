@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  /* Default dark theme for streetwear vibe */
+  --background: #050505;
+  --foreground: #fafafa;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-lime-neon: #d4db57;
+  --color-purple-vibrant: #cf81e4;
+  --color-cyan-neon: #42d2de;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Utilities for Neon Effects */
+@utility neon-text-lime {
+  text-shadow: 0 0 10px rgba(212, 219, 87, 0.7), 0 0 20px rgba(212, 219, 87, 0.5);
+}
+@utility neon-text-purple {
+  text-shadow: 0 0 10px rgba(207, 129, 228, 0.7);
+}
+@utility neon-text-cyan {
+  text-shadow: 0 0 10px rgba(66, 210, 222, 0.7);
+}
+@utility neon-border-lime {
+  box-shadow: 0 0 10px rgba(212, 219, 87, 0.5), inset 0 0 10px rgba(212, 219, 87, 0.5);
+}
+@utility neon-border-purple {
+  box-shadow: 0 0 10px rgba(207, 129, 228, 0.5), inset 0 0 10px rgba(207, 129, 228, 0.5);
+}
+@utility neon-border-cyan {
+  box-shadow: 0 0 10px rgba(66, 210, 222, 0.5), inset 0 0 10px rgba(66, 210, 222, 0.5);
+}

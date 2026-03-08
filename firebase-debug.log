@@ -1,0 +1,685 @@
+[debug] [2026-03-08T20:14:50.354Z] ----------------------------------------------------------------------
+[debug] [2026-03-08T20:14:50.357Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\thavi\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-03-08T20:14:50.357Z] CLI Version:   15.8.0
+[debug] [2026-03-08T20:14:50.357Z] Platform:      win32
+[debug] [2026-03-08T20:14:50.358Z] Node Version:  v22.11.0
+[debug] [2026-03-08T20:14:50.358Z] Time:          Sun Mar 08 2026 22:14:50 GMT+0200 (Eastern European Standard Time)
+[debug] [2026-03-08T20:14:50.358Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-08T20:14:50.361Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-03-08T20:14:53.983Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-08T20:14:53.983Z] > authorizing via signed-in user (tnjdevops@gmail.com)
+[debug] [2026-03-08T20:14:53.983Z] [iam] checking project fake-by-bastard for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-03-08T20:14:53.984Z] Checked if tokens are valid: false, expires at: 1772492513852
+[debug] [2026-03-08T20:14:53.984Z] Checked if tokens are valid: false, expires at: 1772492513852
+[debug] [2026-03-08T20:14:53.985Z] > refreshing access token with scopes: []
+[debug] [2026-03-08T20:14:53.986Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-08T20:14:53.986Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-08T20:14:54.047Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-03-08T20:14:54.047Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-08T20:14:54.056Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions [none]
+[debug] [2026-03-08T20:14:54.056Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions  x-goog-user-project=fake-by-bastard
+[debug] [2026-03-08T20:14:54.056Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:14:54.277Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-03-08T20:14:54.278Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2026-03-08T20:14:54.821Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions 200
+[debug] [2026-03-08T20:14:54.821Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:14:54.822Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:14:54.822Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:14:54.822Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard [none]
+[debug] [2026-03-08T20:14:55.160Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard 200
+[debug] [2026-03-08T20:14:55.160Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard {"projectId":"fake-by-bastard","projectNumber":"2709345657","displayName":"Fake by bastard","name":"projects/fake-by-bastard","resources":{"hostingSite":"fake-by-bastard"},"state":"ACTIVE","etag":"1_bba3abf6-14d7-4546-bdc1-d204df0dcdae"}
+[info] 
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+   The integration is known to work with Next.js version 12 - 15.0. You may encounter errors.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[debug] [2026-03-08T20:15:05.737Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:05.737Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:05.738Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard [none]
+[debug] [2026-03-08T20:15:06.610Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard 200
+[debug] [2026-03-08T20:15:06.610Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard {"name":"projects/fake-by-bastard/sites/fake-by-bastard","defaultUrl":"https://fake-by-bastard.web.app","type":"DEFAULT_SITE"}
+[info] ▲ Next.js 16.1.6 (Turbopack)
+
+[info] - Environments: .env
+
+
+[info]   Creating an optimized production build ...
+
+[info] ✓ Compiled successfully in 4.3s
+
+[info]   Running TypeScript ...
+
+[info]   Collecting page data using 11 workers ...
+
+[info]   Generating static pages using 11 workers (0/5) ...
+
+[info]   Generating static pages using 11 workers (1/5) 
+
+[info]   Generating static pages using 11 workers (2/5) 
+
+[info]   Generating static pages using 11 workers (3/5) 
+
+[info] ✓ Generating static pages using 11 workers (5/5) in 1334.7ms
+
+[info]   Finalizing page optimization ...
+
+[info] 
+
+[info] Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ƒ /api/contact
+
+
+
+[info] ○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+[info] Building a Cloud Function to run this application. This is needed due to:
+[info]  • non-static component /api/contact/route
+[info] 
+[debug] [2026-03-08T20:15:23.083Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:23.084Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:23.084Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard [none]
+[debug] [2026-03-08T20:15:23.808Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard 200
+[debug] [2026-03-08T20:15:23.808Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard {"name":"projects/fake-by-bastard/sites/fake-by-bastard","defaultUrl":"https://fake-by-bastard.web.app","type":"DEFAULT_SITE"}
+[debug] [2026-03-08T20:15:33.946Z] ----------------------------------------------------------------------
+[debug] [2026-03-08T20:15:33.949Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\thavi\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-03-08T20:15:33.950Z] CLI Version:   15.8.0
+[debug] [2026-03-08T20:15:33.950Z] Platform:      win32
+[debug] [2026-03-08T20:15:33.950Z] Node Version:  v22.11.0
+[debug] [2026-03-08T20:15:33.950Z] Time:          Sun Mar 08 2026 22:15:33 GMT+0200 (Eastern European Standard Time)
+[debug] [2026-03-08T20:15:33.950Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-08T20:15:36.790Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-08T20:15:36.791Z] > authorizing via signed-in user (tnjdevops@gmail.com)
+[debug] [2026-03-08T20:15:36.791Z] [iam] checking project fake-by-bastard for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-03-08T20:15:36.793Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:36.793Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:36.794Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions [none]
+[debug] [2026-03-08T20:15:36.794Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions  x-goog-user-project=fake-by-bastard
+[debug] [2026-03-08T20:15:36.795Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:15:37.617Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions 200
+[debug] [2026-03-08T20:15:37.618Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:15:37.618Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:37.618Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:37.619Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard [none]
+[debug] [2026-03-08T20:15:38.057Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard 200
+[debug] [2026-03-08T20:15:38.057Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard {"projectId":"fake-by-bastard","projectNumber":"2709345657","displayName":"Fake by bastard","name":"projects/fake-by-bastard","resources":{"hostingSite":"fake-by-bastard"},"state":"ACTIVE","etag":"1_bba3abf6-14d7-4546-bdc1-d204df0dcdae"}
+[info] 
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+   The integration is known to work with Next.js version 12 - 15.0. You may encounter errors.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[debug] [2026-03-08T20:15:49.025Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:49.025Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:49.025Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard [none]
+[debug] [2026-03-08T20:15:49.835Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard 200
+[debug] [2026-03-08T20:15:49.836Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard {"name":"projects/fake-by-bastard/sites/fake-by-bastard","defaultUrl":"https://fake-by-bastard.web.app","type":"DEFAULT_SITE"}
+[info] ▲ Next.js 16.1.6 (Turbopack)
+
+[info] - Environments: .env
+
+
+[info] ^C
+[debug] [2026-03-08T20:15:56.981Z] ----------------------------------------------------------------------
+[debug] [2026-03-08T20:15:56.984Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\thavi\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-03-08T20:15:56.985Z] CLI Version:   15.8.0
+[debug] [2026-03-08T20:15:56.985Z] Platform:      win32
+[debug] [2026-03-08T20:15:56.985Z] Node Version:  v22.11.0
+[debug] [2026-03-08T20:15:56.985Z] Time:          Sun Mar 08 2026 22:15:56 GMT+0200 (Eastern European Standard Time)
+[debug] [2026-03-08T20:15:56.985Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-08T20:15:59.286Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-08T20:15:59.286Z] > authorizing via signed-in user (tnjdevops@gmail.com)
+[debug] [2026-03-08T20:15:59.287Z] [iam] checking project fake-by-bastard for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-03-08T20:15:59.288Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:59.288Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:15:59.289Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions [none]
+[debug] [2026-03-08T20:15:59.289Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions  x-goog-user-project=fake-by-bastard
+[debug] [2026-03-08T20:15:59.290Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:16:00.169Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions 200
+[debug] [2026-03-08T20:16:00.169Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:16:00.170Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:16:00.171Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:16:00.171Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard [none]
+[debug] [2026-03-08T20:16:00.398Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard 200
+[debug] [2026-03-08T20:16:00.398Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard {"projectId":"fake-by-bastard","projectNumber":"2709345657","displayName":"Fake by bastard","name":"projects/fake-by-bastard","resources":{"hostingSite":"fake-by-bastard"},"state":"ACTIVE","etag":"1_bba3abf6-14d7-4546-bdc1-d204df0dcdae"}
+[info] 
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+   The integration is known to work with Next.js version 12 - 15.0. You may encounter errors.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[debug] [2026-03-08T20:16:13.004Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:16:13.004Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:16:13.005Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard [none]
+[debug] [2026-03-08T20:16:13.896Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard 200
+[debug] [2026-03-08T20:16:13.897Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard {"name":"projects/fake-by-bastard/sites/fake-by-bastard","defaultUrl":"https://fake-by-bastard.web.app","type":"DEFAULT_SITE"}
+[info] ▲ Next.js 16.1.6 (Turbopack)
+
+[info] - Environments: .env
+
+
+[info]   Creating an optimized production build ...
+
+[info] ✓ Compiled successfully in 4.6s
+
+[info]   Running TypeScript ...
+
+[info]   Collecting page data using 11 workers ...
+
+[info]   Generating static pages using 11 workers (0/5) ...
+
+[info]   Generating static pages using 11 workers (1/5) 
+
+[info]   Generating static pages using 11 workers (2/5) 
+
+[info]   Generating static pages using 11 workers (3/5) 
+
+[info] ✓ Generating static pages using 11 workers (5/5) in 1083.2ms
+
+[info]   Finalizing page optimization ...
+
+[info] 
+
+[info] Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ƒ /api/contact
+
+
+[info] 
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+[info] Building a Cloud Function to run this application. This is needed due to:
+[info]  • non-static component /api/contact/route
+[info] 
+[debug] [2026-03-08T20:16:31.499Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:16:31.499Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:16:31.499Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard [none]
+[debug] [2026-03-08T20:16:32.290Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard 200
+[debug] [2026-03-08T20:16:32.290Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard {"name":"projects/fake-by-bastard/sites/fake-by-bastard","defaultUrl":"https://fake-by-bastard.web.app","type":"DEFAULT_SITE"}
+[debug] [2026-03-08T20:18:11.482Z] ----------------------------------------------------------------------
+[debug] [2026-03-08T20:18:11.488Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\thavi\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-03-08T20:18:11.488Z] CLI Version:   15.8.0
+[debug] [2026-03-08T20:18:11.488Z] Platform:      win32
+[debug] [2026-03-08T20:18:11.489Z] Node Version:  v22.11.0
+[debug] [2026-03-08T20:18:11.489Z] Time:          Sun Mar 08 2026 22:18:11 GMT+0200 (Eastern European Standard Time)
+[debug] [2026-03-08T20:18:11.489Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-08T20:18:14.466Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-08T20:18:14.467Z] > authorizing via signed-in user (tnjdevops@gmail.com)
+[debug] [2026-03-08T20:18:14.467Z] [iam] checking project fake-by-bastard for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-03-08T20:18:14.469Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:14.469Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:14.470Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions [none]
+[debug] [2026-03-08T20:18:14.470Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions  x-goog-user-project=fake-by-bastard
+[debug] [2026-03-08T20:18:14.471Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:18:15.307Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions 200
+[debug] [2026-03-08T20:18:15.308Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:18:15.309Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:15.309Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:15.309Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard [none]
+[debug] [2026-03-08T20:18:15.753Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard 200
+[debug] [2026-03-08T20:18:15.753Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard {"projectId":"fake-by-bastard","projectNumber":"2709345657","displayName":"Fake by bastard","name":"projects/fake-by-bastard","resources":{"hostingSite":"fake-by-bastard"},"state":"ACTIVE","etag":"1_bba3abf6-14d7-4546-bdc1-d204df0dcdae"}
+[info] 
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+   The integration is known to work with Next.js version 12 - 15.0. You may encounter errors.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[debug] [2026-03-08T20:18:27.890Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:27.890Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:27.890Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard [none]
+[debug] [2026-03-08T20:18:28.736Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard 200
+[debug] [2026-03-08T20:18:28.736Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard {"name":"projects/fake-by-bastard/sites/fake-by-bastard","defaultUrl":"https://fake-by-bastard.web.app","type":"DEFAULT_SITE"}
+[info] ▲ Next.js 16.1.6 (Turbopack)
+
+[info] - Environments: .env
+
+
+[info]   Creating an optimized production build ...
+
+[info] ✓ Compiled successfully in 4.0s
+
+[info]   Running TypeScript ...
+
+[info]   Collecting page data using 11 workers ...
+
+[info]   Generating static pages using 11 workers (0/5) ...
+
+[info]   Generating static pages using 11 workers (1/5) 
+
+[info]   Generating static pages using 11 workers (2/5) 
+
+[info]   Generating static pages using 11 workers (3/5) 
+
+[info] ✓ Generating static pages using 11 workers (5/5) in 1068.1ms
+
+[info]   Finalizing page optimization ...
+
+[info] 
+
+[info] Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ƒ /api/contact
+
+
+[info] 
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+[info] Building a Cloud Function to run this application. This is needed due to:
+[info]  • non-static component /api/contact/route
+[info] 
+[debug] [2026-03-08T20:18:44.531Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:44.531Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:44.531Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard [none]
+[debug] [2026-03-08T20:18:45.308Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard 200
+[debug] [2026-03-08T20:18:45.309Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fake-by-bastard/sites/fake-by-bastard {"name":"projects/fake-by-bastard/sites/fake-by-bastard","defaultUrl":"https://fake-by-bastard.web.app","type":"DEFAULT_SITE"}
+[debug] [2026-03-08T20:18:54.663Z] [web frameworks] effective firebase.json:  {
+  "hosting": [
+    {
+      "source": ".",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "frameworksBackend": {
+        "region": "europe-west1"
+      },
+      "site": "fake-by-bastard",
+      "rewrites": [
+        {
+          "source": "/**",
+          "function": {
+            "functionId": "ssrfakebybastard",
+            "region": "europe-west1",
+            "pinTag": true
+          }
+        }
+      ],
+      "redirects": [],
+      "headers": [
+        {
+          "source": "/_global-error",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/_global-error/layout,_N_T_/_global-error/page,_N_T_/_global-error"
+            }
+          ]
+        },
+        {
+          "source": "/_not-found",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/_not-found/layout,_N_T_/_not-found/page,_N_T_/_not-found"
+            }
+          ]
+        },
+        {
+          "source": "/favicon.ico",
+          "headers": [
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "content-type",
+              "value": "image/x-icon"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/favicon.ico/layout,_N_T_/favicon.ico/route,_N_T_/favicon.ico"
+            }
+          ]
+        }
+      ],
+      "cleanUrls": true,
+      "trailingSlash": false,
+      "public": ".firebase\\fake-by-bastard\\hosting",
+      "webFramework": "next_ssr"
+    }
+  ],
+  "functions": [
+    {
+      "source": ".firebase\\fake-by-bastard\\functions",
+      "codebase": "firebase-frameworks-fake-by-bastard"
+    }
+  ]
+}
+[debug] [2026-03-08T20:18:54.664Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-08T20:18:54.665Z] > authorizing via signed-in user (tnjdevops@gmail.com)
+[debug] [2026-03-08T20:18:54.665Z] [iam] checking project fake-by-bastard for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]
+[debug] [2026-03-08T20:18:54.665Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:54.665Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:54.666Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions [none]
+[debug] [2026-03-08T20:18:54.666Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions  x-goog-user-project=fake-by-bastard
+[debug] [2026-03-08T20:18:54.666Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2026-03-08T20:18:55.429Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions 200
+[debug] [2026-03-08T20:18:55.429Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2026-03-08T20:18:55.429Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:55.430Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:55.430Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v1/projects/fake-by-bastard/locations/-/functions [none]
+[debug] [2026-03-08T20:18:56.198Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v1/projects/fake-by-bastard/locations/-/functions 200
+[debug] [2026-03-08T20:18:56.198Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v1/projects/fake-by-bastard/locations/-/functions {}
+[debug] [2026-03-08T20:18:56.198Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:56.198Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:56.199Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/-/functions filter=environment%3D%22GEN_2%22
+[debug] [2026-03-08T20:18:57.304Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/-/functions 200
+[debug] [2026-03-08T20:18:57.304Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/-/functions {"functions":[{"name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"build":"projects/2709345657/locations/europe-west1/builds/28539b5a-ab3c-4036-974a-05f8ee58bc22","runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","updateTime":"2026-03-02T22:26:59.274349521Z","labels":{"firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"7f36f82ae3989fa18eeb19d9c5e28ba1e86e65e0","deployment-tool":"cli-firebase"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","createTime":"2026-03-02T22:23:06.035624794Z","satisfiesPzi":true}]}
+[info] i  hosting: The following function(s) are pinned to site fake-by-bastard and will be deployed as well: ssrfakebybastard 
+[info] 
+[info] === Deploying to 'fake-by-bastard'...
+[info] 
+[info] i  deploying functions, hosting 
+[debug] [2026-03-08T20:18:57.308Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:57.309Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:57.309Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard [none]
+[debug] [2026-03-08T20:18:57.503Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard 200
+[debug] [2026-03-08T20:18:57.503Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard {"projectNumber":"2709345657","projectId":"fake-by-bastard","lifecycleState":"ACTIVE","name":"Fake by bastard","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-03-02T22:00:24.425897Z"}
+[info] i  functions: preparing codebase firebase-frameworks-fake-by-bastard for deployment 
+[info] i  functions: ensuring required API cloudfunctions.googleapis.com is enabled... 
+[info] i  functions: ensuring required API cloudbuild.googleapis.com is enabled... 
+[info] i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled... 
+[debug] [2026-03-08T20:18:57.506Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:57.506Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:57.506Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard/adminSdkConfig [none]
+[debug] [2026-03-08T20:18:57.981Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard/adminSdkConfig 200
+[debug] [2026-03-08T20:18:57.981Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard/adminSdkConfig {"projectId":"fake-by-bastard","storageBucket":"fake-by-bastard.firebasestorage.app"}
+[debug] [2026-03-08T20:18:57.982Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:57.982Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:18:57.982Z] >>> [apiv2][query] GET https://runtimeconfig.googleapis.com/v1beta1/projects/fake-by-bastard/configs [none]
+[debug] [2026-03-08T20:18:58.219Z] <<< [apiv2][status] GET https://runtimeconfig.googleapis.com/v1beta1/projects/fake-by-bastard/configs 200
+[debug] [2026-03-08T20:18:58.219Z] <<< [apiv2][body] GET https://runtimeconfig.googleapis.com/v1beta1/projects/fake-by-bastard/configs {}
+[debug] [2026-03-08T20:18:58.220Z] Validating nodejs source
+[warn] !  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory. 
+[warn] !  functions: Please note that there will be breaking changes when you upgrade. 
+[debug] [2026-03-08T20:18:59.594Z] > [functions] package.json contents: {
+  "name": "fbb-landing",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "cross-env": "^10.1.0",
+    "framer-motion": "^12.34.4",
+    "lucide-react": "^0.576.0",
+    "next": "16.1.6",
+    "nodemailer": "^8.0.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "tailwind-merge": "^3.5.0",
+    "firebase-frameworks": "^0.11.0",
+    "firebase-functions": "^6.0.1",
+    "firebase-admin": "^11.11.1"
+  },
+  "main": "server.js",
+  "engines": {
+    "node": "22"
+  }
+}
+[debug] [2026-03-08T20:18:59.594Z] Building nodejs source
+[info] i  functions: Loading and analyzing source code for codebase firebase-frameworks-fake-by-bastard to determine what to deploy 
+[debug] [2026-03-08T20:18:59.595Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-03-08T20:18:59.607Z] Found firebase-functions binary at 'C:\Users\thavi\Desktop\Projects\FBB\fbb-landing\.firebase\fake-by-bastard\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8609
+
+[debug] [2026-03-08T20:19:00.923Z] Got response from /__/functions.yaml {"endpoints":{"ssrfakebybastard":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","region":["europe-west1"],"labels":{},"httpsTrigger":{},"entryPoint":"ssrfakebybastard"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[info] i  extensions: ensuring required API firebaseextensions.googleapis.com is enabled... 
+[debug] [2026-03-08T20:19:05.016Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-08T20:19:05.016Z] > authorizing via signed-in user (tnjdevops@gmail.com)
+[debug] [2026-03-08T20:19:05.017Z] [iam] checking project fake-by-bastard for permissions ["firebase.projects.get","firebaseextensions.instances.list"]
+[debug] [2026-03-08T20:19:05.017Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:05.017Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:05.017Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions [none]
+[debug] [2026-03-08T20:19:05.017Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions  x-goog-user-project=fake-by-bastard
+[debug] [2026-03-08T20:19:05.017Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebaseextensions.instances.list"]}
+[debug] [2026-03-08T20:19:05.775Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions 200
+[debug] [2026-03-08T20:19:05.775Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebaseextensions.instances.list"]}
+[debug] [2026-03-08T20:19:05.777Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:05.777Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:05.777Z] >>> [apiv2][query] GET https://firebaseextensions.googleapis.com/v1beta/projects/fake-by-bastard/instances pageSize=100&pageToken=
+[debug] [2026-03-08T20:19:06.700Z] <<< [apiv2][status] GET https://firebaseextensions.googleapis.com/v1beta/projects/fake-by-bastard/instances 200
+[debug] [2026-03-08T20:19:06.700Z] <<< [apiv2][body] GET https://firebaseextensions.googleapis.com/v1beta/projects/fake-by-bastard/instances {}
+[info] i  functions: Loaded environment variables from .env. 
+[info] i  functions: preparing .firebase\fake-by-bastard\functions directory for uploading... 
+[info] i  functions: packaged C:\Users\thavi\Desktop\Projects\FBB\fbb-landing\.firebase\fake-by-bastard\functions (151.54 MB) for uploading 
+[info] i  functions: ensuring required API run.googleapis.com is enabled... 
+[info] i  functions: ensuring required API eventarc.googleapis.com is enabled... 
+[info] i  functions: ensuring required API pubsub.googleapis.com is enabled... 
+[info] i  functions: ensuring required API storage.googleapis.com is enabled... 
+[info] i  functions: generating the service identity for pubsub.googleapis.com... 
+[debug] [2026-03-08T20:19:19.435Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:19.435Z] Checked if tokens are valid: true, expires at: 1773004493047
+[info] i  functions: generating the service identity for eventarc.googleapis.com... 
+[debug] [2026-03-08T20:19:19.435Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:19.435Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:19.436Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/pubsub.googleapis.com:generateServiceIdentity [none]
+[debug] [2026-03-08T20:19:19.436Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/pubsub.googleapis.com:generateServiceIdentity  x-goog-user-project=2709345657
+[debug] [2026-03-08T20:19:19.436Z] >>> [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/pubsub.googleapis.com:generateServiceIdentity {}
+[debug] [2026-03-08T20:19:19.439Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/eventarc.googleapis.com:generateServiceIdentity [none]
+[debug] [2026-03-08T20:19:19.439Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/eventarc.googleapis.com:generateServiceIdentity  x-goog-user-project=2709345657
+[debug] [2026-03-08T20:19:19.439Z] >>> [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/eventarc.googleapis.com:generateServiceIdentity {}
+[debug] [2026-03-08T20:19:20.476Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/eventarc.googleapis.com:generateServiceIdentity 200
+[debug] [2026-03-08T20:19:20.476Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/eventarc.googleapis.com:generateServiceIdentity {"name":"operations/finished.DONE_OPERATION","done":true,"response":{"@type":"type.googleapis.com/google.api.serviceusage.v1beta1.ServiceIdentity","email":"service-2709345657@gcp-sa-eventarc.iam.gserviceaccount.com","uniqueId":"106845737790188696189"}}
+[debug] [2026-03-08T20:19:20.496Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/pubsub.googleapis.com:generateServiceIdentity 200
+[debug] [2026-03-08T20:19:20.496Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/2709345657/services/pubsub.googleapis.com:generateServiceIdentity {"name":"operations/finished.DONE_OPERATION","done":true,"response":{"@type":"type.googleapis.com/google.api.serviceusage.v1beta1.ServiceIdentity","email":"service-2709345657@gcp-sa-pubsub.iam.gserviceaccount.com","uniqueId":"100545752723614338650"}}
+[debug] [2026-03-08T20:19:20.500Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:20.500Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:20.500Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard [none]
+[debug] [2026-03-08T20:19:20.832Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard 200
+[debug] [2026-03-08T20:19:20.832Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard {"projectNumber":"2709345657","projectId":"fake-by-bastard","lifecycleState":"ACTIVE","name":"Fake by bastard","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-03-02T22:00:24.425897Z"}
+[debug] [2026-03-08T20:19:20.832Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:20.832Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:20.832Z] >>> [apiv2][query] GET https://compute.googleapis.com/compute/v1/projects/2709345657 [none]
+[debug] [2026-03-08T20:19:21.091Z] <<< [apiv2][status] GET https://compute.googleapis.com/compute/v1/projects/2709345657 403
+[debug] [2026-03-08T20:19:21.091Z] <<< [apiv2][body] GET https://compute.googleapis.com/compute/v1/projects/2709345657 {"error":{"code":403,"message":"Compute Engine API has not been used in project 2709345657 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","errors":[{"message":"Compute Engine API has not been used in project 2709345657 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","domain":"usageLimits","reason":"accessNotConfigured","extendedHelp":"https://console.developers.google.com"}],"status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"service":"compute.googleapis.com","serviceTitle":"Compute Engine API","activationUrl":"https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657","containerInfo":"2709345657","consumer":"projects/2709345657"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Compute Engine API has not been used in project 2709345657 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657"}]}]}}
+[debug] [2026-03-08T20:19:21.092Z] unable to look up default compute service account. Falling back to 2709345657-compute@developer.gserviceaccount.com. Error: {"name":"FirebaseError","children":[],"context":{"body":{"error":{"code":403,"message":"Compute Engine API has not been used in project 2709345657 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","errors":[{"message":"Compute Engine API has not been used in project 2709345657 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","domain":"usageLimits","reason":"accessNotConfigured","extendedHelp":"https://console.developers.google.com"}],"status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"service":"compute.googleapis.com","serviceTitle":"Compute Engine API","activationUrl":"https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657","containerInfo":"2709345657","consumer":"projects/2709345657"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Compute Engine API has not been used in project 2709345657 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657"}]}]}},"response":{"statusCode":403}},"exit":1,"message":"Request to https://compute.googleapis.com/compute/v1/projects/2709345657 had HTTP Error: 403, Compute Engine API has not been used in project 2709345657 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/compute.googleapis.com/overview?project=2709345657 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":403}
+[debug] [2026-03-08T20:19:21.094Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:21.095Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:21.095Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/fake-by-bastard/versions [none]
+[debug] [2026-03-08T20:19:21.095Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/fake-by-bastard/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase","firebase-web-framework":"next_ssr"}}
+[debug] [2026-03-08T20:19:23.015Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/fake-by-bastard/versions 200
+[debug] [2026-03-08T20:19:23.015Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/fake-by-bastard/versions {"name":"projects/2709345657/sites/fake-by-bastard/versions/f70e3497179dd98d","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase","firebase-web-framework":"next_ssr"}}
+[debug] [2026-03-08T20:19:23.016Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:23.016Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:23.016Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/fake-by-bastard/billingInfo [none]
+[debug] [2026-03-08T20:19:23.816Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/fake-by-bastard/billingInfo 200
+[debug] [2026-03-08T20:19:23.816Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/fake-by-bastard/billingInfo {"name":"projects/fake-by-bastard/billingInfo","projectId":"fake-by-bastard","billingAccountName":"billingAccounts/017A92-E4DE70-EBCCFC","billingEnabled":true}
+[debug] [2026-03-08T20:19:23.818Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:23.818Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:23.818Z] >>> [apiv2][query] POST https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/functions:generateUploadUrl [none]
+[debug] [2026-03-08T20:19:24.163Z] <<< [apiv2][status] POST https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/functions:generateUploadUrl 200
+[debug] [2026-03-08T20:19:24.163Z] <<< [apiv2][body] POST https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/functions:generateUploadUrl {"uploadUrl":"https://storage.googleapis.com/gcf-v2-uploads-2709345657.europe-west1.cloudfunctions.appspot.com/a649d97d-dc84-41de-b37f-f15bacbc995a.zip?GoogleAccessId=service-2709345657@gcf-admin-robot.iam.gserviceaccount.com&Expires=1773002964&Signature=ezYQeBOO3cKpGTnr0UanemJyFa4OaZwFuEc%2F4Uw5%2F%2B%2FKtUxRrZKaOXv9%2FCD8jFu5VfvfPMA5K9uCEEpqU%2FdP8h7rBWaS%2BGz1R0VTuCzZZjNn2XcHw4g0HFDXnpcXrn1jBjG8%2F0ANlhYU8j%2Bx9DK9fFYsUAspA3I%2FgmVldIxUKp4WDPKm%2BqFL0hFAWfGjAAd7yqAcEv8PI3vvreb2fBe2BWwP1BgYLMRlkVG2BKg5FjASrfv8h6guQI8Q3PZ8Lzu3DLDNxAnD7rS3Al7mrpmWH29pvRNAohKRegAlvS2cIYpASNXcFu3TTcI8Mkl5KHJyAmXgDFzNeiBH99%2B%2BLP%2FLuw%3D%3D","storageSource":{"bucket":"gcf-v2-uploads-2709345657.europe-west1.cloudfunctions.appspot.com","object":"a649d97d-dc84-41de-b37f-f15bacbc995a.zip"}}
+[debug] [2026-03-08T20:19:24.165Z] >>> [apiv2][query] PUT https://storage.googleapis.com/gcf-v2-uploads-2709345657.europe-west1.cloudfunctions.appspot.com/a649d97d-dc84-41de-b37f-f15bacbc995a.zip GoogleAccessId=service-2709345657%40gcf-admin-robot.iam.gserviceaccount.com&Expires=1773002964&Signature=ezYQeBOO3cKpGTnr0UanemJyFa4OaZwFuEc%2F4Uw5%2F%2B%2FKtUxRrZKaOXv9%2FCD8jFu5VfvfPMA5K9uCEEpqU%2FdP8h7rBWaS%2BGz1R0VTuCzZZjNn2XcHw4g0HFDXnpcXrn1jBjG8%2F0ANlhYU8j%2Bx9DK9fFYsUAspA3I%2FgmVldIxUKp4WDPKm%2BqFL0hFAWfGjAAd7yqAcEv8PI3vvreb2fBe2BWwP1BgYLMRlkVG2BKg5FjASrfv8h6guQI8Q3PZ8Lzu3DLDNxAnD7rS3Al7mrpmWH29pvRNAohKRegAlvS2cIYpASNXcFu3TTcI8Mkl5KHJyAmXgDFzNeiBH99%2B%2BLP%2FLuw%3D%3D
+[debug] [2026-03-08T20:19:24.165Z] >>> [apiv2][body] PUT https://storage.googleapis.com/gcf-v2-uploads-2709345657.europe-west1.cloudfunctions.appspot.com/a649d97d-dc84-41de-b37f-f15bacbc995a.zip [stream]
+[debug] [2026-03-08T20:19:29.317Z] <<< [apiv2][status] PUT https://storage.googleapis.com/gcf-v2-uploads-2709345657.europe-west1.cloudfunctions.appspot.com/a649d97d-dc84-41de-b37f-f15bacbc995a.zip 200
+[debug] [2026-03-08T20:19:29.317Z] <<< [apiv2][body] PUT https://storage.googleapis.com/gcf-v2-uploads-2709345657.europe-west1.cloudfunctions.appspot.com/a649d97d-dc84-41de-b37f-f15bacbc995a.zip [omitted]
+[info] +  functions: .firebase\fake-by-bastard\functions source uploaded successfully 
+[info] i  hosting[fake-by-bastard]: beginning deploy... 
+[info] i  hosting[fake-by-bastard]: found 33 files in .firebase\fake-by-bastard\hosting 
+[debug] [2026-03-08T20:19:29.346Z] [hosting] uploading with 200 concurrency
+[debug] [2026-03-08T20:19:29.401Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:29.401Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:29.404Z] [hosting] hash cache [LmZpcmViYXNlXGZha2UtYnktYmFzdGFyZFxob3N0aW5n] stored for 33 files
+[debug] [2026-03-08T20:19:29.404Z] [hosting][hash queue][FINAL] {"max":40,"min":1,"avg":24.515151515151516,"active":0,"complete":33,"success":33,"errored":0,"retried":0,"total":33,"elapsed":51}
+[debug] [2026-03-08T20:19:29.405Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/2709345657/sites/fake-by-bastard/versions/f70e3497179dd98d:populateFiles [none]
+[debug] [2026-03-08T20:19:29.405Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/2709345657/sites/fake-by-bastard/versions/f70e3497179dd98d:populateFiles {"files":{"/window.svg":"6bd2003bd35bb32c1c0d99ab3aeac0cc1edaefd79f27df1d954bc87184048d74","/vercel.svg":"529a1a21b4a82475a82db26173c28d7b27e2dc9d4b900eaf1c5329d96eea4ddd","/next.svg":"0665b9ab4493aa9d7e988b57024e28772ae543e804b8cf6b0a3633854b7c3c7f","/globe.svg":"6502a3e6120bf2d6e8417e7c40bb57fb8a6954de9c86d3f43076a75b60cd23a2","/file.svg":"5a09df6187e21aa9a7d05094389385876ac93c818e1dcbb77a26a8fe408bf79c","/assets/fbb_logo.png":"74475b337db863aebe63f2f5922a5d5f04efda380a3e7377ab8fc5eb95634012","/assets/fbb_avatar.png":"c712e7f9b14de069532c4b5ab3809fae945a738483318d8268d79088cb3a93d0","/_global-error.html":"ed41cf0ca16028c77d0edf1f5072a1d84979d9dadd249fb440dba9fc8f8b3358","/index.html":"4c8acc54b54c69c4232cff72f9921cb13579c73f639d4f1020ff476fa19bd336","/_not-found.html":"28fc7bd2b933cffdb4f558c8d92b2a8ab6945f403bc7d0d741c339c811bbb60b","/500.html":"ed41cf0ca16028c77d0edf1f5072a1d84979d9dadd249fb440dba9fc8f8b3358","/404.html":"28fc7bd2b933cffdb4f558c8d92b2a8ab6945f403bc7d0d741c339c811bbb60b","/_next/static/media/bbc41e54d2fcbd21-s.799d8ef8.woff2":"d4009d939263227ebf50c0795c481e213f357d7420c6e2aeae9e270341c2794e","/_next/static/media/8a480f0b521d4e75-s.8e0177b5.woff2":"8d292901989d49484a1601ca452e9a5867e0bb875ea47ebe965cce34f9ccfe9f","/_next/static/media/7178b3e590c64307-s.b97b3418.woff2":"2435c9cd3d80b370af0d12f1623ee96c47460d286fa4e52e283371b801696fe6","/_next/static/media/4fa387ec64143e14-s.c1fdd6c2.woff2":"b69bc48415f924b2ba601fc1d4e410378fafb8b8835d133b888e023e782ae276","/_next/static/chunks/ff1a16fafef87110.js":"1c5ce9de9f2087594a99c79ed2344979288c2efaeb57adf3aecb7d6c8dfa5bcf","/_next/static/chunks/turbopack-727abecc1ae60de7.js":"69acdfd44eb964691f122be7a3364f7bb35a0e1a8d13fe0a055284c7747d7be9","/_next/static/media/favicon.0b3bf435.ico":"36eaaa9259cda5765c4061fa8b7bf61c74dbda3a2a721a0811c73f5dae61a2e9","/_next/static/chunks/d2be314c3ece3fbe.js":"57e59eea60280d8b4821797483ce89dddb4eb8fbf27f60dd186ec8f7d8d055fd","/favicon.ico":"36eaaa9259cda5765c4061fa8b7bf61c74dbda3a2a721a0811c73f5dae61a2e9","/_next/static/b8Irrt3h7XaYc3jGsrysd/_ssgManifest.js":"dc28a4dc92fe352ed5d2201bd3972ce47691bc8e89e0400a68d1541d0567c6d5","/_next/static/chunks/7cb560f483491a55.css":"4fe83816473e3a8a79990c0ca219375e727cbfe6275c8604a9329252d4ab379b","/_next/static/b8Irrt3h7XaYc3jGsrysd/_clientMiddlewareManifest.json":"61663fde99b3394d71653f41c19fe91269442622a4a6695f8352a70fbf5ca4c1","/_next/static/b8Irrt3h7XaYc3jGsrysd/_buildManifest.js":"dcbe1c9b9159ca21caea98e1bad364012ae284e9551375ca62b83d2811efac91","/_next/static/chunks/21a0a4061f3ab64d.js":"d62cb16e07b7088789f5857328c7e95450010d941d082a30dd7d1f527b1c5c53","/_next/static/media/caa3a2e1cccd8315-s.p.853070df.woff2":"b8beb80fe637dcc578d27d7e150cdee79a0b23985b81868ca8ddd974f26ac166","/_next/static/media/797e433ab948586e-s.p.dbea232f.woff2":"b64ce94058db3b6558b284f93ad64afaddc35ee2ff5e53ce48b833ff3a74e820","/_next/static/chunks/a6dad97d9634a72d.js.map":"25ae05f2ece4bc46d2351a2660b3f4347f1adc4181c38f3f596f60ccd615db6f","/_next/static/chunks/a6dad97d9634a72d.js":"18e28d3214eda45048d80d3925ea7627b809e69ad2e95f7f98459e9146a61c3d","/_next/static/chunks/5c0aac8a5f149952.js":"4fa601cabddfa1ffb62d274a4937a1a53fcb4284ea9390ea63569a69c6b1ecef","/_next/static/chunks/65ab31b7e9ed6e15.js":"c9ec8220a79bb5983a2bb440d94a7091c058bb56098ac57bb9a58394c6d2b219","/_next/static/chunks/aee6c7720838f8a2.js":"2637c9df2508bf673bbe4ab0c6c97fcb378607a0ba5b1cd16e657cbd9ee17ccd"}}
+[debug] [2026-03-08T20:19:30.371Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/2709345657/sites/fake-by-bastard/versions/f70e3497179dd98d:populateFiles 200
+[debug] [2026-03-08T20:19:30.371Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/2709345657/sites/fake-by-bastard/versions/f70e3497179dd98d:populateFiles {"uploadRequiredHashes":["c9ec8220a79bb5983a2bb440d94a7091c058bb56098ac57bb9a58394c6d2b219","28fc7bd2b933cffdb4f558c8d92b2a8ab6945f403bc7d0d741c339c811bbb60b","4c8acc54b54c69c4232cff72f9921cb13579c73f639d4f1020ff476fa19bd336","ed41cf0ca16028c77d0edf1f5072a1d84979d9dadd249fb440dba9fc8f8b3358"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files"}
+[debug] [2026-03-08T20:19:30.372Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:30.372Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:30.372Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:30.372Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:30.372Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:30.372Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:30.372Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:30.372Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:30.373Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/c9ec8220a79bb5983a2bb440d94a7091c058bb56098ac57bb9a58394c6d2b219 [none]
+[debug] [2026-03-08T20:19:30.373Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/c9ec8220a79bb5983a2bb440d94a7091c058bb56098ac57bb9a58394c6d2b219 [stream]
+[debug] [2026-03-08T20:19:30.374Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/28fc7bd2b933cffdb4f558c8d92b2a8ab6945f403bc7d0d741c339c811bbb60b [none]
+[debug] [2026-03-08T20:19:30.374Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/28fc7bd2b933cffdb4f558c8d92b2a8ab6945f403bc7d0d741c339c811bbb60b [stream]
+[debug] [2026-03-08T20:19:30.376Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/4c8acc54b54c69c4232cff72f9921cb13579c73f639d4f1020ff476fa19bd336 [none]
+[debug] [2026-03-08T20:19:30.376Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/4c8acc54b54c69c4232cff72f9921cb13579c73f639d4f1020ff476fa19bd336 [stream]
+[debug] [2026-03-08T20:19:30.377Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/ed41cf0ca16028c77d0edf1f5072a1d84979d9dadd249fb440dba9fc8f8b3358 [none]
+[debug] [2026-03-08T20:19:30.377Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/ed41cf0ca16028c77d0edf1f5072a1d84979d9dadd249fb440dba9fc8f8b3358 [stream]
+[debug] [2026-03-08T20:19:30.378Z] [hosting][populate queue][FINAL] {"max":972,"min":972,"avg":972,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":977}
+[debug] [2026-03-08T20:19:30.378Z] [hosting] uploads queued: 4
+[info] i  hosting: uploading new files [0/4] (0%) 
+[debug] [2026-03-08T20:19:31.455Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/28fc7bd2b933cffdb4f558c8d92b2a8ab6945f403bc7d0d741c339c811bbb60b 200
+[debug] [2026-03-08T20:19:31.455Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/28fc7bd2b933cffdb4f558c8d92b2a8ab6945f403bc7d0d741c339c811bbb60b [stream]
+[debug] [2026-03-08T20:19:31.464Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/c9ec8220a79bb5983a2bb440d94a7091c058bb56098ac57bb9a58394c6d2b219 200
+[debug] [2026-03-08T20:19:31.464Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/c9ec8220a79bb5983a2bb440d94a7091c058bb56098ac57bb9a58394c6d2b219 [stream]
+[debug] [2026-03-08T20:19:31.497Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/ed41cf0ca16028c77d0edf1f5072a1d84979d9dadd249fb440dba9fc8f8b3358 200
+[debug] [2026-03-08T20:19:31.497Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/ed41cf0ca16028c77d0edf1f5072a1d84979d9dadd249fb440dba9fc8f8b3358 [stream]
+[debug] [2026-03-08T20:19:31.618Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/4c8acc54b54c69c4232cff72f9921cb13579c73f639d4f1020ff476fa19bd336 200
+[debug] [2026-03-08T20:19:31.618Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/fake-by-bastard/versions/f70e3497179dd98d/files/4c8acc54b54c69c4232cff72f9921cb13579c73f639d4f1020ff476fa19bd336 [stream]
+[debug] [2026-03-08T20:19:31.619Z] [hosting][upload queue][FINAL] {"max":1246,"min":1083,"avg":1137,"active":0,"complete":4,"success":4,"errored":0,"retried":0,"total":4,"elapsed":1248}
+[info] i  hosting: upload complete 
+[info] +  hosting[fake-by-bastard]: file upload complete 
+[debug] [2026-03-08T20:19:31.619Z] [hosting] deploy completed after 2296ms
+[info] i  functions: updating Node.js 22 (2nd Gen) function firebase-frameworks-fake-by-bastard:ssrfakebybastard(europe-west1)... 
+[debug] [2026-03-08T20:19:31.626Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:31.626Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:31.627Z] >>> [apiv2][query] PATCH https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard updateMask=name%2CbuildConfig.runtime%2CbuildConfig.entryPoint%2CbuildConfig.source.storageSource.bucket%2CbuildConfig.source.storageSource.object%2CbuildConfig.environmentVariables%2CbuildConfig.sourceToken%2CserviceConfig.environmentVariables%2CserviceConfig.ingressSettings%2CserviceConfig.timeoutSeconds%2CserviceConfig.serviceAccountEmail%2CserviceConfig.availableMemory%2CserviceConfig.minInstanceCount%2CserviceConfig.maxInstanceCount%2CserviceConfig.maxInstanceRequestConcurrency%2CserviceConfig.availableCpu%2CserviceConfig.vpcConnector%2CserviceConfig.vpcConnectorEgressSettings%2Clabels
+[debug] [2026-03-08T20:19:31.627Z] >>> [apiv2][body] PATCH https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard {"name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-uploads-2709345657.europe-west1.cloudfunctions.appspot.com","object":"a649d97d-dc84-41de-b37f-f15bacbc995a.zip"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""}},"serviceConfig":{"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":null,"timeoutSeconds":null,"serviceAccountEmail":null,"availableMemory":"256Mi","minInstanceCount":null,"maxInstanceCount":null,"maxInstanceRequestConcurrency":80,"availableCpu":"1","vpcConnector":null,"vpcConnectorEgressSettings":null},"labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"}}
+[debug] [2026-03-08T20:19:32.840Z] <<< [apiv2][status] PATCH https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard 200
+[debug] [2026-03-08T20:19:32.840Z] <<< [apiv2][body] PATCH https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2"},"done":false}
+[debug] [2026-03-08T20:19:32.841Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:32.842Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:32.842Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:19:33.156Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:19:33.156Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","state":"NOT_STARTED"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION"},"done":false}
+[debug] [2026-03-08T20:19:33.664Z] [update-firebase-frameworks-fake-by-bastard-europe-west1-ssrfakebybastard] Retrying task index 0
+[debug] [2026-03-08T20:19:33.665Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:33.665Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:33.665Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:19:33.878Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:19:33.878Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","state":"NOT_STARTED"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION"},"done":false}
+[debug] [2026-03-08T20:19:34.883Z] [update-firebase-frameworks-fake-by-bastard-europe-west1-ssrfakebybastard] Retrying task index 0
+[debug] [2026-03-08T20:19:34.883Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:34.883Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:34.883Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:19:35.130Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:19:35.130Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=europe-west1/2c25891e-e292-486b-86d5-92af95169ffa?project=2709345657"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa"},"done":false}
+[debug] [2026-03-08T20:19:37.142Z] [update-firebase-frameworks-fake-by-bastard-europe-west1-ssrfakebybastard] Retrying task index 0
+[debug] [2026-03-08T20:19:37.143Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:37.143Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:37.143Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:19:37.489Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:19:37.490Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=europe-west1/2c25891e-e292-486b-86d5-92af95169ffa?project=2709345657"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa"},"done":false}
+[debug] [2026-03-08T20:19:41.494Z] [update-firebase-frameworks-fake-by-bastard-europe-west1-ssrfakebybastard] Retrying task index 0
+[debug] [2026-03-08T20:19:41.495Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:41.495Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:41.495Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:19:41.708Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:19:41.708Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=europe-west1/2c25891e-e292-486b-86d5-92af95169ffa?project=2709345657"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa"},"done":false}
+[debug] [2026-03-08T20:19:49.714Z] [update-firebase-frameworks-fake-by-bastard-europe-west1-ssrfakebybastard] Retrying task index 0
+[debug] [2026-03-08T20:19:49.714Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:49.714Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:19:49.714Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:19:50.054Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:19:50.054Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=europe-west1/2c25891e-e292-486b-86d5-92af95169ffa?project=2709345657"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa"},"done":false}
+[debug] [2026-03-08T20:20:00.066Z] [update-firebase-frameworks-fake-by-bastard-europe-west1-ssrfakebybastard] Retrying task index 0
+[debug] [2026-03-08T20:20:00.067Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:20:00.067Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:20:00.067Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:20:00.328Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:20:00.328Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=europe-west1/2c25891e-e292-486b-86d5-92af95169ffa?project=2709345657"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa"},"done":false}
+[debug] [2026-03-08T20:20:10.343Z] [update-firebase-frameworks-fake-by-bastard-europe-west1-ssrfakebybastard] Retrying task index 0
+[debug] [2026-03-08T20:20:10.343Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:20:10.343Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:20:10.343Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:20:10.583Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:20:10.584Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=europe-west1/2c25891e-e292-486b-86d5-92af95169ffa?project=2709345657"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa"},"done":false}
+[debug] [2026-03-08T20:20:20.595Z] [update-firebase-frameworks-fake-by-bastard-europe-west1-ssrfakebybastard] Retrying task index 0
+[debug] [2026-03-08T20:20:20.596Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:20:20.596Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:20:20.596Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:20:20.898Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:20:20.898Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=europe-west1/2c25891e-e292-486b-86d5-92af95169ffa?project=2709345657"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa"},"done":false}
+[debug] [2026-03-08T20:20:30.899Z] [update-firebase-frameworks-fake-by-bastard-europe-west1-ssrfakebybastard] Retrying task index 0
+[debug] [2026-03-08T20:20:30.899Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:20:30.899Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:20:30.900Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 [none]
+[debug] [2026-03-08T20:20:30.998Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 200
+[debug] [2026-03-08T20:20:30.999Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454 {"name":"projects/fake-by-bastard/locations/europe-west1/operations/operation-1773001171848-64c890108cd10-ef8008f0-69000454","metadata":{"@type":"type.googleapis.com/google.cloud.functions.v2.OperationMetadata","createTime":"2026-03-08T20:19:32.799047151Z","target":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","verb":"update","cancelRequested":false,"apiVersion":"v2","requestResource":{"@type":"type.googleapis.com/google.cloud.functions.v2.Function","name":"projects/fake-by-bastard/locations/europe-west1/functions/ssrfakebybastard","buildConfig":{"runtime":"nodejs22","entryPoint":"ssrfakebybastard","source":{"storageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1773001172710795"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/fake-by-bastard/locations/europe-west1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-2709345657-europe-west1","object":"ssrfakebybastard/function-source.zip","generation":"1772490185384370"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/fake-by-bastard/serviceAccounts/2709345657-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","timeoutSeconds":60,"environmentVariables":{"SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"587","SMTP_SECURE":"false","SMTP_USER":"tnjdevops@gmail.com","SMTP_PASS":"euzzzjnnoxnloyjn","CONTACT_EMAIL":"pasi@fakebybastard.com","VERCEL_URL":"fake-by-bastard.web.app","__FIREBASE_FRAMEWORKS_ENTRY__":"next.js","FIREBASE_CONFIG":"{\"projectId\":\"fake-by-bastard\",\"storageBucket\":\"fake-by-bastard.firebasestorage.app\"}","GCLOUD_PROJECT":"fake-by-bastard","EVENTARC_CLOUD_EVENT_SOURCE":"projects/fake-by-bastard/locations/europe-west1/services/ssrfakebybastard","FUNCTION_TARGET":"ssrfakebybastard","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://ssrfakebybastard-iwsnk6pfxq-ew.a.run.app","serviceAccountEmail":"2709345657-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"ssrfakebybastard-00001-xew","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","labels":{"deployment-tool":"cli-firebase","firebase-functions-codebase":"firebase-frameworks-fake-by-bastard","firebase-functions-hash":"79660d4d109b73edc021b942270d0244a73252c7"},"environment":"GEN_2","url":"https://europe-west1-fake-by-bastard.cloudfunctions.net/ssrfakebybastard","satisfiesPzi":true},"stages":[{"name":"BUILD","message":"Build in progress","state":"IN_PROGRESS","resource":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa","resourceUri":"https://console.cloud.google.com/cloud-build/builds;region=europe-west1/2c25891e-e292-486b-86d5-92af95169ffa?project=2709345657"},{"name":"SERVICE","state":"NOT_STARTED"}],"operationType":"UPDATE_FUNCTION","buildName":"projects/2709345657/locations/europe-west1/builds/2c25891e-e292-486b-86d5-92af95169ffa"},"done":false}
+[debug] [2026-03-08T20:22:04.542Z] ----------------------------------------------------------------------
+[debug] [2026-03-08T20:22:04.548Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\thavi\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-03-08T20:22:04.549Z] CLI Version:   15.8.0
+[debug] [2026-03-08T20:22:04.549Z] Platform:      win32
+[debug] [2026-03-08T20:22:04.549Z] Node Version:  v22.11.0
+[debug] [2026-03-08T20:22:04.550Z] Time:          Sun Mar 08 2026 22:22:04 GMT+0200 (Eastern European Standard Time)
+[debug] [2026-03-08T20:22:04.550Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-08T20:22:08.282Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-08T20:22:08.283Z] > authorizing via signed-in user (tnjdevops@gmail.com)
+[debug] [2026-03-08T20:22:08.283Z] [iam] checking project fake-by-bastard for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-03-08T20:22:08.284Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:22:08.284Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:22:08.286Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions [none]
+[debug] [2026-03-08T20:22:08.286Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions  x-goog-user-project=fake-by-bastard
+[debug] [2026-03-08T20:22:08.286Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:22:09.113Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions 200
+[debug] [2026-03-08T20:22:09.113Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fake-by-bastard:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-03-08T20:22:09.113Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:22:09.114Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:22:09.114Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard [none]
+[debug] [2026-03-08T20:22:09.560Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard 200
+[debug] [2026-03-08T20:22:09.560Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fake-by-bastard {"projectId":"fake-by-bastard","projectNumber":"2709345657","displayName":"Fake by bastard","name":"projects/fake-by-bastard","resources":{"hostingSite":"fake-by-bastard"},"state":"ACTIVE","etag":"1_bba3abf6-14d7-4546-bdc1-d204df0dcdae"}
+[info] 
+[info] === Deploying to 'fake-by-bastard'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-03-08T20:22:09.564Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:22:09.564Z] Checked if tokens are valid: true, expires at: 1773004493047
+[debug] [2026-03-08T20:22:09.565Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/fake-by-bastard/versions [none]
+[debug] [2026-03-08T20:22:09.565Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/fake-by-bastard/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
